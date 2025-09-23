@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+export RUBYOPT="-W0 ${RUBYOPT}"
+exec bundle exec rspec "$@"
+

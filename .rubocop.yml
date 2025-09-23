@@ -1,0 +1,65 @@
+plugins:
+  - rubocop-rails
+
+require:
+  - rubocop/cop/lint/percent_string_array
+
+AllCops:
+  SuggestExtensions: false
+  NewCops: enable
+  TargetRubyVersion: 3.3
+  Exclude:
+    - "Gemfile"
+    - "bin/**/*"
+    - "db/**/*"
+    - "db/schema.rb"
+    - "db/seeds.rb"
+    - "config/**/*"
+    - "Rakefile"
+    - "config.ru"
+    - "node_modules/**/*"
+    - "vendor/**/*"
+    - "spec/**/*"
+
+Layout/LineLength:
+  Max: 140
+
+Metrics/BlockLength:
+  Exclude:
+    - "spec/**/*"
+
+Rails:
+  Enabled: true
+Style/Documentation:
+  Enabled: false
+
+Style/FrozenStringLiteralComment:
+  Enabled: false
+
+Style/StringLiterals:
+  EnforcedStyle: double_quotes
+
+Style/SymbolArray:
+  Enabled: false
+
+Bundler/OrderedGems:
+  Enabled: false
+
+Layout/SpaceInsidePercentLiteralDelimiters:
+  Enabled: false
+
+Layout/MultilineMethodCallIndentation:
+  EnforcedStyle: indented
+
+Metrics/MethodLength:
+  Max: 50
+
+Metrics/AbcSize:
+  Max: 50
+
+Rails/SkipsModelValidations:
+  Exclude:
+
+Rails/Output:
+  Exclude:
+    - "db/seeds.rb"
