@@ -231,7 +231,7 @@ GEM
     rubocop-ast (1.47.1)
       parser (>= 3.3.7.2)
       prism (~> 1.4)
-    rubocop-rails (2.33.3)
+    rubocop-rails (2.33.4)
       activesupport (>= 4.2.0)
       lint_roller (~> 1.1)
       rack (>= 1.1)
@@ -269,7 +269,7 @@ DEPENDENCIES
   rails (~> 7.2.2, >= 7.2.2.2)
   rspec-rails (~> 6.1)
   rubocop (~> 1.66)
-  rubocop-rails (~> 2.25)
+  rubocop-rails (~> 2.33)
   tzinfo-data
 
 BUNDLED WITH
