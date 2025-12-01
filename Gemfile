@@ -44,5 +44,5 @@ group :development, :test do
 
   # RuboCop linters
   gem "rubocop", "~> 1.66", require: false
-  gem "rubocop-rails", "~> 2.25", require: false
+  gem "rubocop-rails", "~> 2.34", require: false
 end
