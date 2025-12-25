@@ -43,6 +43,6 @@ group :development, :test do
   gem "database_cleaner-active_record"
 
   # RuboCop linters
-  gem "rubocop", "~> 1.66", require: false
+  gem "rubocop", "~> 1.82", require: false
   gem "rubocop-rails", "~> 2.25", require: false
 end
